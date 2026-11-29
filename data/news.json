@@ -35,6 +35,7 @@
   "arrivaswitch2liteleaksvelaprezzouscitaecaratteristichedellanuovaconsoleportatilenintendoeveryeyeit",
   "aumentiinternetcasaemobilelerimodulazionidinovembre2026comparasemplice",
   "aumentiinternetcasaemobilelerimodulazionidiottobre2026comparasemplice",
+  "aumentitariffecellularitraiprincipalioperatoriprevistinel2027chisonocomedisdireealternativebusinessonlineit",
   "aumentitimadicembre2026egennaio2027rincaripermobileefissoinarrivocomparasemplice",
   "aumentitimcasa2026perchélabollettainternetèsalitaselectranet",
   "aumentitimnovembre2026egennaio2027rincariperfissoetimvisioncomparasemplice",
@@ -235,6 +236,7 @@
   "daznangebotoktober202650rabattdazn499eurodslweb",
   "daznangebotzubosnienherzegowinaschwedendienationsleagueab499eurosehendazn",
   "daznangebotzufcbayernvsarsenalchampionsleagueab2499eurosehendazn",
+  "daznangebotzuhoffenheimvsfcaugsburgjetztunlimitedfür2499eurosicherndazn",
   "daznangebotzukroatienvsenglandnationsleagueab499eurosehendazn",
   "daznangebotzurchampionsleaguejetztunlimitedfür2499eurosicherndazn",
   "daznangebotzuscfreiburgvsfcbayernbundesligaab2499eurosehendazn",
@@ -415,6 +417,7 @@
   "fwa1gbpsprezzievelocitàaconfrontoconlafibracorcom",
   "fútbolparabarconorangepreciosytarifasroamses",
   "fútbolparabares202627preciosycómocontratarloenergíaroams",
+  "gamepass8giochiviail3011premiuma1299shatteredio",
   "gammasuzuki2027nuoveautoericonfermedimodelliibridi4x4elettricaeskyinarrivoda2145055900eurobusinessonlineit",
   "gammasuzuki2027nuoveautoericonfermetramodelliibridi4x4elettricaeskyinarrivotra2145055900eurobusinessonlineit",
   "gasversouninvernodaiprezzimoltoaltiaquantoammontanoleriservedisponibiliskytg24",
@@ -629,6 +632,7 @@
   "offerteinternetconregalodimarzo2026comparasemplice",
   "offerteinternetdiottobre2026attivalafibrada1995mesefacileit",
   "offerteinternetdiottobre2026pianida1995mesefacileit",
+  "offerteinternetiliaddifinenovembre2026prezzida2299bloccatipersemprefacileit",
   "offerteinternetperilblackfriday2025tuttelepromodisponibilicomparasemplice",
   "offerteinternetsottoi20mesepromodinovembrefacileit",
   "offerteinternettvpromodisettembre2026facileit",
@@ -1014,6 +1018,46 @@
   "übertragungvonbundesligachampionsleagueundeuropaleagueindersaison202728fußballlivebeidaznsehenalleinformationenzudentvre"
  ],
  "items": [
+  {
+   "date": "2026-11-29T11:13:16+01:00",
+   "type": "novita",
+   "service": "DAZN",
+   "country": "DE",
+   "text": "DAZN-Angebot zu Hoffenheim vs. FC Augsburg: Jetzt Unlimited für 24,99 Euro sichern - DAZN",
+   "source": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPR0hpM2o5Y29vR3pIMDBaLXRJTW9WSk1qRkpaNlRCN0tya3pXOE52YWJlWDRNamNSWWRxWDJnVVhtNzdGUm5YeF9Oem0wSUVEWkt2cEZFMG1iLVR2cHJ5TExwZ3BqaFRrb2dLRFFJRGFIdnpiU3NyMDEwQ2RnaC1ZMVFndXlWZXlDUmFDNk1mbG1FeDl2R3BETzZVY0FTNWJ4MDRGWGlHM29TN0lXU0lvSU5JUjEwXzZDZkwtZHJyeEdKRlVSMHJNQ0RKNEJiSlFnQzN6MlRNVWU2aFJUdmk3cWN4RQ?oc=5",
+   "query": "DAZN Preis Angebot",
+   "found": "2026-11-29T14:30:28.611722+01:00"
+  },
+  {
+   "date": "2026-11-29T09:01:00+01:00",
+   "type": "novita",
+   "service": "TIM",
+   "country": "IT",
+   "text": "Aumenti tariffe cellulari tra i principali operatori previsti nel 2027: chi sono, come disdire e alternative - Businessonline.it",
+   "source": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPanRsNUtwVzBFb1ZRcHhJWW94bjZXNmxNRUl2WE43VVVVY1Vkc09LUGhrOGJUQ2ZfT1JOckhfVDFvdlQ4VTdsbmszYmR5NDRjc2tTTnU4SjhTcEo2T0s1T3VEOHhzLS1xVUxYOXY2YnZ5S0JfRFhkazFQQjBYV1AxTEZMWDFGSUtCSDJ2b0JHeVhVcEl3OHNRYlVIM1Zyd1dmbnBaQmZvS0FOVnd1UmFzc3k2NmdwRkVrdjJGQU5seEpXZmN6NC01RlBSSG9ZSXREY2JyeTd4Nl9xcHdxS0tzajY3WW5MWFhj?oc=5",
+   "query": "offerte TIM fibra",
+   "found": "2026-11-29T14:30:28.611722+01:00"
+  },
+  {
+   "date": "2026-11-29T07:38:22+01:00",
+   "type": "novita",
+   "service": "TIM",
+   "country": "IT",
+   "text": "Offerte internet Iliad di fine novembre 2026: prezzi da 22,99€ bloccati per sempre - Facile.it",
+   "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9VRzE1VUtOck4xWjVtLXRtcnhrYW1IY3pvSk1jNnJLbWpSYlE3T05JYWstSXlNZFgtTE9XOE9VWXJhM190YWl4QWFrdXJYdUtmVkQ3TFBqQUExSmxnTm9CNXVGeE1SZ0xCVzdHRDhHV1k1VHZpTjNmZExHTlgtZw?oc=5",
+   "query": "offerte TIM fibra",
+   "found": "2026-11-29T14:30:28.611722+01:00"
+  },
+  {
+   "date": "2026-11-29T07:21:52+01:00",
+   "type": "novita",
+   "service": "PlayStation Plus",
+   "country": "IT",
+   "text": "Game Pass: 8 Giochi Via il 30/11, Premium a 12,99 € - shattered.io",
+   "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLUdCMUdFQmxzSDBpbjlBN0Yyeld1WmQ2d1E4SVowbGdOd1pmVFI5RzFPNXR3SldqZnN4LVMwVmJkWkhSazFrbm1FbjhSc3pibEV2LVNGamxoNTNmOVlfaVhwU1lUZTltTUZYblJDZ2JjUHJndE90eFRHb1dJSGlDTFdmd01TcktXbUlhVXFGUFg?oc=5",
+   "query": "PlayStation Plus prezzo",
+   "found": "2026-11-29T14:30:28.611722+01:00"
+  },
   {
    "date": "2026-11-28T13:16:20+01:00",
    "type": "novita",
@@ -2473,46 +2517,6 @@
    "source": "https://news.google.com/rss/articles/CBMiggNBVV95cUxNUlZ3ZHc2d3YxTExqS0dKZGJVbk9VNkRBU0stY1F2cnNhY21fTjBjRHVEYmhsSXA0SDEyTzlySVZGMG1fVXRMS2pWYnFkSjd3M1Vlb0l6bWJRUGFvVTVITnNEcWJmdXR6U2dpVnJJSldPbjBYR09xNHBXTXY2SFB3ZlRVclprY1Z2THd4U1VPdFNHZXNBTVBFdENfZXV3b2gzYWsxTWdxRXM0b093cEk3bzZPVVktVkJZenM5T1NlTUpHSGhGbUtfSktUQ0llb2FTOXZ1VU94WjhIZWtUUHZ5QW5GSDc4dDNXMDVyZ3pOa0IyT2Y1elFqT1hkMFYxMl95OTNLRTBwcUk0OEg1ZnptZE9PRGgwTWFwZTZNLUxQb2dJenhnZXBtY0Jiclg1MkQwak9hbEJPVkhtbERTbTBQWGJxV3RSQjdEdUE4eWpsQ2huQ1o5QzgwbGlKci11VkVkSHFIc3ZkOUpHREdSSEpvdDZtZGlaUWlZLUxFWS1mckJtQQ?oc=5",
    "query": "DAZN oferta plan",
    "found": "2026-11-19T04:38:42.583581+01:00"
-  },
-  {
-   "date": "2026-11-18T16:23:00+01:00",
-   "type": "novita",
-   "service": "PlayStation Plus",
-   "country": "IT",
-   "text": "PlayStation, al via gli sconti del Black Friday: giochi fino all'80%, cuffie, DualSense e abbonamenti Plus - SmartWorld",
-   "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcnhpekpDNVduQlZmVEkzSVludFBkVkFLb1gxXzhvTmxJcWtXakJZX0pFVnlFTTlkZDRFUlcwR3h1el9BeC1XTmVDMGZZaTY4a29iT2tJUXF4VkFfSENqSUtGUzZ4S3M2RE1PMGZFbE56VFc4NzhzX0oxendOaXJRSnJvdjk2cl9QN0NmZWJ5VDhCd1J1X3c?oc=5",
-   "query": "PlayStation Plus prezzo",
-   "found": "2026-11-25T09:47:45.626018+01:00"
-  },
-  {
-   "date": "2026-11-18T16:00:00+01:00",
-   "type": "novita",
-   "service": "TIM",
-   "country": "IT",
-   "text": "WindTre aumenta: la linea di casa costa fino a 3 € in più da dicembre a febbraio - selectra.net",
-   "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9yTk5sWk1taEZXWUtObDJINWhxc3hwc21LTVVmUHJzWmJPbzNvcURlMjZHZDNJNlFsbjRZZDVmcVhrSWRtYlBvanVHMXlJQXhOT2lqY2FuRUloTldhLUFiN0lTbWVPUE1qZ09zZ1h6T3BJaXFIOFREaw?oc=5",
-   "query": "offerte TIM fibra",
-   "found": "2026-11-18T23:05:51.173113+01:00"
-  },
-  {
-   "date": "2026-11-18T15:40:58+01:00",
-   "type": "novita",
-   "service": "TIM",
-   "country": "IT",
-   "text": "Come trovare le offerte internet casa vantaggiose a novembre 2026 - Facile.it",
-   "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NclJuUkk3OHdjME9HWnlCVXpENlZMNjFXeW45aWw5OGI3MHdUNllrTHktWFEwejZqb0pnc25ZVk1kaXZrb2haX25PcmZRd3ZDSDJudHM0VVcySm9raUdfOFhwQmFILVBTX1JhdkxMZ01xZVFZZlE?oc=5",
-   "query": "offerte TIM fibra",
-   "found": "2026-11-25T20:24:09.426704+01:00"
-  },
-  {
-   "date": "2026-11-18T15:30:00+01:00",
-   "type": "novita",
-   "service": "TIM",
-   "country": "IT",
-   "text": "TIM aumenta: la SIM ricaricabile costa fino a 2,99 € in più dal 3 dicembre - selectra.net",
-   "source": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSHFOR3ZqaWFFTDRuNUVpTkdZcDlNZWlmZXBXTWtuMDEtMTVxRzU1TzEwZDBWVnhZdEtKbWMwNnRuZXB1UTVnZHIyOEE2M0doMWdxZC1CeW5hWEZ0bHprbUtnSXJsM0hxT2JwaHF3RFdwVzYxbnJpVXR3emVnSlZ3eU8wc2k?oc=5",
-   "query": "offerte TIM fibra",
-   "found": "2026-11-18T23:05:51.173113+01:00"
   }
  ]
 }
