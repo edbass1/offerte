@@ -663,6 +663,7 @@
   "offertefastwebdidicembre2026casaultrascendea3395eigigaillimitatirestanofinoal10gennaioselectranet",
   "offertefibraopenfibercasaconfrontowindtreiliadearubacorcom",
   "offertefibraotticadicembre20263tariffeaconfrontofacileit",
+  "offertefibrasenzavincolidicembre20267promoapartireda1990almesecomparasemplice",
   "offertefibrasotto20eurolemiglioriaprezzoscontatodiottobre2026sostariffe",
   "offertefissopiùmobilediottobre2026risparmifinoa84nelprimoannocomparasemplice",
   "offertefissopiùmobiledisettembre2026risparmifinoa84lannocomparasemplice",
@@ -806,6 +807,7 @@
   "playstationthefirst30yearsprezzoequandoarrivainitaliaicrewplaycom",
   "playstationthefirst30yearsprezzoequandoarrivainitaliawwwicrewplaycom",
   "plenitudefibrada1790euroalmesenuovepromoconulteriorescontoper24mesimondomobilewebit",
+  "plenitudefibratornaaregalare3mesididaznmyclubpasscomefunzionalapromomondomobilewebit",
   "plenitudeluceegastornatalapromocondisneygratisper6mesimondomobilewebit",
   "pokémon30anniversarioprezzoedatadiuscitadellecollezioniconstatuinamewemewtwoeveryeyeit",
   "pokémondataprezzoecontenutidellecollezioniultrapremiumdel30anniversarioeveryeyeit",
@@ -1399,6 +1401,16 @@
    "found": "2026-12-04T07:03:30.522769+01:00"
   },
   {
+   "date": "2026-12-03T09:00:00+01:00",
+   "type": "novita",
+   "service": "TIM",
+   "country": "IT",
+   "text": "Offerte fibra senza vincoli dicembre 2026: 7 promo a partire da 19,90€ al mese - ComparaSemplice",
+   "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ObnNvZEtpbjA2c09NamthcWMyeU9TTnpkdGFTeGZrWnZpTURfX0Q0SlQyeU5zVkFUUm1hUnFHZWhWclpXcXBFNWxlaE1ZTTNpYzEtem1zd3BhMjRqUjdiWkdGR29rck5SdFBKRXowN3NzNndzbjZVYg?oc=5",
+   "query": "offerte TIM fibra",
+   "found": "2026-12-06T22:56:23.715032+01:00"
+  },
+  {
    "date": "2026-12-03T00:01:13+01:00",
    "type": "novita",
    "service": "DAZN",
@@ -1517,6 +1529,16 @@
    "source": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02Vl9VT1ROX2czMnpvdG9KRVVQald6cXVRQzRoZ3NvMzZic21mbk16blFZUU1aUG45bG1OTk05d3Mzd2VGemd2YXNiSTBOTUo5TGxxN3UwdXE3c0l1eFRPWk15NXAyUzNoVGJQUktNaE5lLVB3S01F?oc=5",
    "query": "Sky offerta prezzo",
    "found": "2026-12-02T05:38:21.758453+01:00"
+  },
+  {
+   "date": "2026-12-01T19:49:00+01:00",
+   "type": "novita",
+   "service": "TIM",
+   "country": "IT",
+   "text": "Plenitude Fibra torna a regalare 3 mesi di DAZN MyClubPass: come funziona la promo - MondoMobileWeb.it",
+   "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQazBWMjlPbFg4NXh2MDBuODN0eVJaMm93REg1SkctdWtXdTk5Yy01MG5pSXItVS1LRkY2WnNHWkVqdFJ1NFBXSlRaNUtYenpmZnVxRnJ1QUt4SHdydFRTRXBva0R4LWVsVFltWTRUdmZ3OVdFSzg5TjFnOWZLUW5EdHR2VHFtZWc2V1JrSU9ja1FCMEZpLTlZbW1vZ0YzMmIzMnYxWTdtTUxQcWtUcW1UZXhLUm9EOG5WRUcw?oc=5",
+   "query": "offerte TIM fibra",
+   "found": "2026-12-06T22:56:23.715032+01:00"
   },
   {
    "date": "2026-12-01T18:44:32+01:00",
@@ -2587,26 +2609,6 @@
    "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWEVLWml4SEZTOE03WlNPSWNkbHlpTVhSZEd4aEdiTFVRUnJtX0NaMUg0dm9CNTJnNHNUUWpLXzJUcGl2VmZCQ3VGcGFWZTFXblZNY2VNYmVndFlsVE1wOC15UlFKazBTSkhLZUpDZk15U1VMOU9BdjF6TzBXbGJjai1GY0VjVnVyN2pWOVVwc1Y0TnpzSE1haWVyWmJ1bEFidG5rUGFn?oc=5",
    "query": "DAZN Preis Angebot",
    "found": "2026-11-24T03:18:18.279396+01:00"
-  },
-  {
-   "date": "2026-11-23T17:36:00+01:00",
-   "type": "novita",
-   "service": "Sky TV",
-   "country": "IT",
-   "text": "No Man's Sky al -75%, bastano 15€ per esplorare e sopravvivere fra i pianeti - SpazioGames",
-   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSEtFa3NuNGtjZUk2d1AxTUQtVzQwTGgwbFU1SHo3M3RhamRqWVptaUo0UG1XNE4ydHc1U1J3OUxYbjhBZzNkbGxmWWNOczlmY09uSTJRY0RSWkpFSDBsNmZXc1pzM3B1eW5YRmhWUFlXX1NqVzNVclh2OFVBYzRrM0E3aDZldjF6cV82RXc4OWhDdWFBcXJqaEFoSWM1T0xGMEc3X2pza1RiS2JKbFE?oc=5",
-   "query": "Sky offerta prezzo",
-   "found": "2026-11-24T03:18:18.279396+01:00"
-  },
-  {
-   "date": "2026-11-23T16:05:45+01:00",
-   "type": "novita",
-   "service": "DAZN",
-   "country": "ES",
-   "text": "DAZN ofrece un 50 % de descuento en sus planes anuales por el Black Friday - Neeo",
-   "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSWhaSDV2dXQwNzJlVW1WemYxUndyYjlPbVpPc0dJOEZDMEFIOE5QSWdHb3IwaDdUeTFhWEhDcDRzOWVrZWs3ajMwVnpraUFidWwwbkFpeFEzZHl2aFp5ZzV2ZU92Y3Q2UTdSM19nUWZhMnZvY1h3SU94WC1RemFiYnRlTDlBeVpSYmQtWkVLWE1RMS1Oamw2N1paV1o3eDVnRjBNWjZzdw?oc=5",
-   "query": "DAZN oferta plan",
-   "found": "2026-11-24T14:54:48.689099+01:00"
   }
  ]
 }
