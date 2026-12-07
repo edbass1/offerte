@@ -1,5 +1,5 @@
 {
- "run": "2026-12-07T04:35:21.010510+01:00",
+ "run": "2026-12-07T16:39:08.561203+01:00",
  "sources": [
   {
    "service": "Sky TV",
@@ -13,20 +13,22 @@
    "url": "https://www.sky.it/tv/sky-calcio",
    "ok": true,
    "prices_found": 4,
-   "promo_words": 14
+   "promo_words": 15
   },
   {
    "service": "Sky TV",
    "url": "https://www.sky.it/offerte",
    "ok": true,
    "prices_found": 2,
-   "promo_words": 10
+   "promo_words": 11
   },
   {
    "service": "DAZN",
    "url": "https://www.dazn.com/es-ES/welcome",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.dazn.com/es-ES/welcome"
+   "ok": true,
+   "prices_found": 0,
+   "promo_words": 0,
+   "note": "nessun prezzo nel testo (pagina dinamica?) - mantenuti ultimi valori noti"
   },
   {
    "service": "DAZN",
@@ -47,8 +49,9 @@
   {
    "service": "DAZN",
    "url": "https://www.dazn.com/de-DE/news/fussball/dazn-angebot-zur-champions-league-jetzt-unlimited-fuer-2499-euro-sichern/175va0epjd8z31wm00qk8bx2p4",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.dazn.com/de-DE/news/fussball/dazn-angebot-zur-champions-league-jetzt-unlimited-fuer-2499-euro-sichern/175va0epjd8z31wm00qk8bx2p4"
+   "ok": true,
+   "prices_found": 3,
+   "promo_words": 24
   },
   {
    "service": "DAZN",
@@ -83,8 +86,9 @@
   {
    "service": "Teleboy",
    "url": "https://www.teleboy.ch/tv",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.teleboy.ch/tv"
+   "ok": true,
+   "prices_found": 3,
+   "promo_words": 5
   },
   {
    "service": "PlayStation Plus",
@@ -167,8 +171,8 @@
    "url": "https://www.sky.it/offerte",
    "ok": true,
    "prices_found": 2,
-   "promo_words": 10
+   "promo_words": 11
   }
  ],
- "events": 2
+ "events": 8
 }
