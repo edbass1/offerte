@@ -110,6 +110,7 @@
   "blackweeksgestartetskyundwowfür25euroinsidedigital",
   "bollettadellalucequantosirisparmiascegliendoloffertamiglioresulmercatoskytg24",
   "bollette373prezziluceperivulnerabilisfidadioffertefralebigdelmercatoskytg24",
+  "bollettegasversolinvernopiùcarodisempreamilanofinoa210euroinpiùalmeseskytg24",
   "bolletteluceegasarerastringesuicambidiprezzocosadevecontrollareilclientesostariffe",
   "bolletteluceegasconvieneloffertaaprezzofissoovariabileskytg24",
   "bollettenuovodecretoperfissareiltettoalgasloscontoscatteràdal2027skytg24",
@@ -269,6 +270,7 @@
   "daznanovembre2026prezziepianipervederelaserieafacileit",
   "daznaottobre2026pianiperlaserieaelosportda1199facileit",
   "daznbaissesesprixenbelgiqueetlanceunabonnementàmoinsde5eurosparmoisdhnet",
+  "daznbaissesestarifsenbelgiquevoiciquivaenprofiterlesoir",
   "daznbajaun50elplanfútbolporelclásico999almessicontratashastael25deoctubreroamses",
   "daznblackfridayangebotchampionsleagueliveschonfür2499eurodslweb",
   "dazncasseleprixdesonabonnement799parmoispendantunanpourprofiterdusportariase",
@@ -1151,6 +1153,16 @@
    "found": "2026-12-08T17:51:11.066091+01:00"
   },
   {
+   "date": "2026-12-08T16:22:10+01:00",
+   "type": "novita",
+   "service": "DAZN",
+   "country": "BE",
+   "text": "DAZN baisse ses tarifs en Belgique, voici qui va en profiter - Le Soir",
+   "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVlRVWGtHdk5UbU00SlpOLWZsYzBaeGR5M3BsRU1SeTJiblFkZmNRYUFmUlVmYXgzeU94aEZZd01wYkYwWjE3cUx1Z1IxNVNpMXVLVHFGMERaeVBZbDZ2WDlQZUp0S1RXR3gzaDZIV3NmVWpEMGxHeTZ5dm1xX0tzVXRfb1djaGV2Yl9laUhPcVhHUllUQjhRaUtNRV9jVWlsbExmWDdFTGV1OTQ?oc=5",
+   "query": "DAZN prix abonnement",
+   "found": "2026-12-09T03:43:19.135766+01:00"
+  },
+  {
    "date": "2026-12-08T16:05:17+01:00",
    "type": "novita",
    "service": "DAZN",
@@ -1689,6 +1701,16 @@
    "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rV2xMQl9fUVVDUGE0QkJWVVQxU2R5bkRhWE1BME4yLWw3OXRkYkhudFlkcmQxTThfSUtHaldGTDVpWW5TSGppLVhjUmxyTUdwcjVhRjBaemdvZDhnMTZoUVBteEY2Qk9XMXNIOWlJclNFM0Z6UXc?oc=5",
    "query": "offerte TIM fibra",
    "found": "2026-12-04T07:03:30.522769+01:00"
+  },
+  {
+   "date": "2026-12-02T06:00:28+01:00",
+   "type": "novita",
+   "service": "Sky TV",
+   "country": "IT",
+   "text": "Bollette gas, verso l'inverno più caro di sempre: a Milano fino a 210 euro in più al mese - Sky TG24",
+   "source": "https://news.google.com/rss/articles/CBMid0FVX3lxTE14dE9aTWhpZXFpVTdqNjQ3RzJBNTFOSmk2LTVhd2xWVnphZGlXeDdiRFp0OUpRRnR2ZXBjdkxpSDM5djRucTY2M2hfVlljRVNwOEZrXzcxZUlXdFFFcEJlS0VHY2N4SUtDcTNPcVVBcUxka19ZUjA4?oc=5",
+   "query": "Sky offerta prezzo",
+   "found": "2026-12-09T03:43:19.135766+01:00"
   },
   {
    "date": "2026-12-02T05:54:33+01:00",
@@ -2619,26 +2641,6 @@
    "source": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2Ul85QlN1djNSdk5wT1ZWMWgxbVlILW9JbkxWWjZxWGdIWW10dThnckZMazJoT3pfR3Jac3F0Wi1Eek03anVWOEpKVHJFUjdXNm5UTjhrTWluWmVLN1dVZHgxTnBkX1EwQXk4LWZJdW1xYmN5NjhHSWln?oc=5",
    "query": "PlayStation Plus prezzo",
    "found": "2026-11-25T20:24:09.426704+01:00"
-  },
-  {
-   "date": "2026-11-25T09:31:00+01:00",
-   "type": "novita",
-   "service": "PlayStation Plus",
-   "country": "IT",
-   "text": "PlayStation Plus: oggi l'annuncio dei nuovi giochi gratis per PS4 e PS5 di dicembre - Everyeye.it",
-   "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObTZJU0RvQWZobFREMnZSdDdEM1l0Y1FPYXlVSloxcld3anFsZW84dmRqbWc0bUJFcmU2Nm1rZ29wZVZESi1fT2gtWHJZLXRVa1BlT05xRmUtbXg2TFBLU0Y5SFFNdzNralNHdEdDOFp4LW40bmx3cHZhdFpfb3ZMcVI2UlVFeHFBRUhvUUYxbmlmb05zc1NKei1seXFFX0ZwUjNtOW5FYUE?oc=5",
-   "query": "PlayStation Plus prezzo",
-   "found": "2026-12-02T05:38:21.758453+01:00"
-  },
-  {
-   "date": "2026-11-25T09:00:00+01:00",
-   "type": "novita",
-   "service": "PlayStation Plus",
-   "country": "IT",
-   "text": "PlayStation: Black Friday, PSVR2 in sconto ma non PS5 - games.gg",
-   "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVkFPLXV3aEFRLTBKN0NYX3c1VUdOSFZWNDllYTMyVS0teFZjb0VSR1dvc3VoRTQtLUVjQXNlZGFIbG9qUVlTdFNHMWVpYTc3NmdpejZUc08wbFRfekRpdWdhV3FJaUZhbUxsRFVvaHJhLUtCbXZEM2YtOHZkQ0tNLV9yTTVjRTMtY1BYM2c3SGpaRXpseXc?oc=5",
-   "query": "PlayStation Plus prezzo",
-   "found": "2026-12-04T07:03:30.522769+01:00"
   }
  ]
 }
