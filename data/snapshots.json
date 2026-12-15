@@ -1,31 +1,27 @@
 {
  "https://www.sky.it/offerte/sky-sport-sky-calcio-insieme": {
   "prices": [
-   "14,90€",
-   "15,09€",
    "29,99€",
-   "37,99€"
+   "88,90€"
   ],
-  "checked": "2026-12-15T03:06:13.341715+01:00",
-  "promo_words": 18
+  "checked": "2026-12-15T22:49:19.174942+01:00",
+  "promo_words": 13
  },
  "https://www.sky.it/tv/sky-calcio": {
   "prices": [
-   "14,90€",
-   "15,09€",
-   "19,90€",
-   "29,99€"
+   "19,90€"
   ],
-  "checked": "2026-12-15T03:06:13.341715+01:00",
-  "promo_words": 15
+  "checked": "2026-12-15T22:49:19.174942+01:00",
+  "promo_words": 10
  },
  "https://www.sky.it/offerte": {
   "prices": [
-   "16,99€",
-   "31,99€"
+   "26,99€",
+   "31,99€",
+   "50,99€"
   ],
-  "checked": "2026-12-15T03:06:13.341715+01:00",
-  "promo_words": 11
+  "checked": "2026-12-15T22:49:19.174942+01:00",
+  "promo_words": 12
  },
  "https://www.dazn.com/de-DE/news/fussball/dazn-angebot-zur-champions-league-jetzt-unlimited-fuer-2499-euro-sichern/175va0epjd8z31wm00qk8bx2p4": {
   "prices": [
@@ -33,7 +29,7 @@
    "24.99Eur",
    "34,99€"
   ],
-  "checked": "2026-12-12T09:49:11.263033+01:00",
+  "checked": "2026-12-15T22:49:19.174942+01:00",
   "promo_words": 24
  },
  "https://www.teleboy.ch/tv": {
@@ -42,7 +38,7 @@
    "CHF14.90",
    "CHF29.90"
   ],
-  "checked": "2026-12-12T09:49:11.263033+01:00",
+  "checked": "2026-12-15T22:49:19.174942+01:00",
   "promo_words": 5
  },
  "https://www.mondomobileweb.it/320325-playstation-plus-aumento-di-prezzo-per-tutti-i-piani-in-versione-mensile-e-trimestrale/": {
@@ -130,7 +126,7 @@
    "€4.99",
    "€59.99"
   ],
-  "checked": "2026-12-15T03:06:13.341715+01:00",
+  "checked": "2026-12-15T22:49:19.174942+01:00",
   "promo_words": 0
  },
  "https://zattoo.com/at/en/offers": {
@@ -142,7 +138,7 @@
    "5,90€",
    "6,90€"
   ],
-  "checked": "2026-12-15T03:06:13.341715+01:00",
+  "checked": "2026-12-15T22:49:19.174942+01:00",
   "promo_words": 0
  },
  "https://www.windtre.it/offerte-fibra/super-fibra-internet-a-casa": {
@@ -158,7 +154,7 @@
    "5,99eur",
    "5,99€"
   ],
-  "checked": "2026-12-15T03:06:13.341715+01:00",
+  "checked": "2026-12-15T22:49:19.174942+01:00",
   "promo_words": 6
  },
  "https://www.fastweb.it/adsl-fibra-ottica/fastweb-casa-start/": {
@@ -178,7 +174,7 @@
    "9,95€",
    "€37"
   ],
-  "checked": "2026-12-15T03:06:13.341715+01:00",
+  "checked": "2026-12-15T22:49:19.174942+01:00",
   "promo_words": 16
  },
  "https://www.fastweb.it/adsl-fibra-ottica/fastweb-casa-pro/": {
@@ -197,7 +193,7 @@
    "9,95€",
    "€37"
   ],
-  "checked": "2026-12-15T03:06:13.341715+01:00",
+  "checked": "2026-12-15T22:49:19.174942+01:00",
   "promo_words": 16
  },
  "https://www.fastweb.it/adsl-fibra-ottica/fastweb-casa-ultra/": {
@@ -217,7 +213,7 @@
    "9,95€",
    "€37"
   ],
-  "checked": "2026-12-15T03:06:13.341715+01:00",
+  "checked": "2026-12-15T22:49:19.174942+01:00",
   "promo_words": 16
  }
 }

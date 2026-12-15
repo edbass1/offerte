@@ -1,32 +1,34 @@
 {
- "run": "2026-12-15T03:06:13.341715+01:00",
+ "run": "2026-12-15T22:49:19.174942+01:00",
  "sources": [
   {
    "service": "Sky TV",
    "url": "https://www.sky.it/offerte/sky-sport-sky-calcio-insieme",
    "ok": true,
-   "prices_found": 4,
-   "promo_words": 18
+   "prices_found": 2,
+   "promo_words": 13
   },
   {
    "service": "Sky TV",
    "url": "https://www.sky.it/tv/sky-calcio",
    "ok": true,
-   "prices_found": 4,
-   "promo_words": 15
+   "prices_found": 1,
+   "promo_words": 10
   },
   {
    "service": "Sky TV",
    "url": "https://www.sky.it/offerte",
    "ok": true,
-   "prices_found": 2,
-   "promo_words": 11
+   "prices_found": 3,
+   "promo_words": 12
   },
   {
    "service": "DAZN",
    "url": "https://www.dazn.com/es-ES/welcome",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.dazn.com/es-ES/welcome"
+   "ok": true,
+   "prices_found": 0,
+   "promo_words": 0,
+   "note": "nessun prezzo nel testo (pagina dinamica?) - mantenuti ultimi valori noti"
   },
   {
    "service": "DAZN",
@@ -47,8 +49,9 @@
   {
    "service": "DAZN",
    "url": "https://www.dazn.com/de-DE/news/fussball/dazn-angebot-zur-champions-league-jetzt-unlimited-fuer-2499-euro-sichern/175va0epjd8z31wm00qk8bx2p4",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.dazn.com/de-DE/news/fussball/dazn-angebot-zur-champions-league-jetzt-unlimited-fuer-2499-euro-sichern/175va0epjd8z31wm00qk8bx2p4"
+   "ok": true,
+   "prices_found": 3,
+   "promo_words": 24
   },
   {
    "service": "DAZN",
@@ -83,8 +86,9 @@
   {
    "service": "Teleboy",
    "url": "https://www.teleboy.ch/tv",
-   "ok": false,
-   "error": "403 Client Error: Forbidden for url: https://www.teleboy.ch/tv"
+   "ok": true,
+   "prices_found": 3,
+   "promo_words": 5
   },
   {
    "service": "PlayStation Plus",
@@ -166,9 +170,9 @@
    "service": "Sky Wifi",
    "url": "https://www.sky.it/offerte",
    "ok": true,
-   "prices_found": 2,
-   "promo_words": 11
+   "prices_found": 3,
+   "promo_words": 12
   }
  ],
- "events": 20
+ "events": 25
 }
