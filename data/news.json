@@ -634,6 +634,7 @@
   "laligapordaznconpreciopromocionalcómocontrataryverlospartidosconlamejorofertasportingnews",
   "laligapormovistarplusydaznjornada17ypreciosneogolcom",
   "lamiglioreoffertasuskycinemadramaquotidianonazionale",
+  "lanavidadllegaadazncondescuentosdehastael25dazngroup",
   "lanavidadllegaadazncondescuentosdehastael25diarioas",
   "lanavidadllegaadazncondescuentosdehastael25mundoplustv",
   "laportadesvelacómoelbarcelonarechazóunaofertamillonariadelpsgporlamineyamalparanosotrosnotienepreciodazn",
@@ -818,6 +819,7 @@
   "offerteinternetcasaconbollettinopostalenovembre2026comparasemplice",
   "offerteinternetcasaconbollettinopostaleottobre2026comparasemplice",
   "offerteinternetcasadicembre2026da1550facileit",
+  "offerteinternetcasadicembre2026fibrada1990attivazionegratisescontifissomobilecomparasemplice",
   "offerteinternetcasanovembre2026fibrada1990escontifinoa6almesecomparasemplice",
   "offerteinternetchiamateillimitateipianidiottobre2026facileit",
   "offerteinternetconattivazionegratispianida1995mesefacileit",
@@ -1161,6 +1163,7 @@
   "skywifipergiàclientiskytvinomaggiounbuonoregaloamazonda75euromondomobilewebit",
   "skywifipergiàclientiskytvinomaggiounbuonoregaloamazonda75euromondomobilewebitnewstelefoniaofferte",
   "skywifiregalaunbuonoamazonda100euroaiclientiskytvtecnoandroid",
+  "skywifiregalaunbuonoamazonda75euroaiclientiskytvtecnoandroid",
   "skywifitornainpromoda1690euroalmesepergiàclientiskytvsuftthopenfibermondomobilewebit",
   "skywifitvecinemaa3590almeseconunannodiprimeinregalotomshardware",
   "skywifitvecinemaa3590almeseconunannodiprimeinregalowwwtomshwit",
@@ -1209,6 +1212,7 @@
   "timaumentaalcuneoffertediretefissa299euroalmesedanovembrehdblogit",
   "timaumentaancoradagennaiorincarisufissomobileetimvisionlsmsperbloccareilprezzoentroil28dicembreblogsicilia",
   "timaumentaancoraiprezzistangatasuretefissaetimvisionhdblogit",
+  "timaumentadagennaiolsmsdamandareentroil28dicembreperbloccareilprezzowebnews",
   "timaumentaiprezziditimvisionchipagheràdipiùedaquandohdblogit",
   "timaumentalasimricaricabilecostafinoa299inpiùdal3dicembreselectranet",
   "timaumentaletariffedal3dicembrecomeevitareilrincarofinoa299eurotechpost",
@@ -1343,6 +1347,26 @@
   "übertragungvonbundesligachampionsleagueundeuropaleagueindersaison202728fußballlivebeidaznsehenalleinformationenzudentvre"
  ],
  "items": [
+  {
+   "date": "2026-12-19T09:34:21+01:00",
+   "type": "novita",
+   "service": "TIM",
+   "country": "IT",
+   "text": "TIM aumenta da gennaio: l'SMS da mandare entro il 28 dicembre per bloccare il prezzo - Webnews",
+   "source": "https://news.google.com/rss/articles/CBMickFVX3lxTE01LV9VYnFtaWhnMWlnVUpxRF9xS09VRUJmU3Z1RmJiVXI4ZDJMU2l2X3VHdlZVa3ZQVFdMckx0TmFrUGhHUjI1aFMzMklzeXAySlR5TnIwc0RHdU15VTIzN3NQOG05QTlidWRZOVgyY0lUUQ?oc=5",
+   "query": "TIMVISION offerta",
+   "found": "2026-12-19T10:23:48.208731+01:00"
+  },
+  {
+   "date": "2026-12-19T06:50:00+01:00",
+   "type": "novita",
+   "service": "Sky TV",
+   "country": "IT",
+   "text": "Sky Wifi regala un buono Amazon da 75 euro ai clienti Sky TV - TecnoAndroid",
+   "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVXdISjlIcG4zTFRHUnlsZi1PTUNybmxuekc3dEpRcUlWT05icTktQnJiTXFubENwNEtDbXQxUm96eHB4Y3oxbDhYWkdZSFhnc192Ym1RZ2ItaWhSdFc1RzZUU1lHMWNRclJfanF5WG93TXFNVGNiVTVVczNVRnRBTkhIRWZuaWk2NGJWb3RRd0FfbGRqNVowY29zTTFraENHd0JlNQ?oc=5",
+   "query": "Sky offerta prezzo",
+   "found": "2026-12-19T10:23:48.208731+01:00"
+  },
   {
    "date": "2026-12-18T18:53:00+01:00",
    "type": "novita",
@@ -2364,6 +2388,16 @@
    "found": "2026-12-11T01:19:42.033521+01:00"
   },
   {
+   "date": "2026-12-10T20:49:19+01:00",
+   "type": "novita",
+   "service": "DAZN",
+   "country": "ES",
+   "text": "La Navidad llega a DAZN con descuentos de hasta el 25% - DAZN Group",
+   "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN3Nad2FrcXRvY2l4eTRDWE4wZHZLc2ZxUU5lRTRNeUtfcEY4dzBNcUNYc2FuYUdHMldOYW9XeEYzT2lBdW11QmpydjZhUTF6a2oxOF94aV9sZjhUN2NjOWRHalRvQUJpVzZ5aUNmMkliR21aYmJNejdTN19yd1EwUjZYd2RHVEdoSEJENnFoYmM?oc=5",
+   "query": "DAZN precio",
+   "found": "2026-12-19T10:23:48.208731+01:00"
+  },
+  {
    "date": "2026-12-10T20:39:15+01:00",
    "type": "novita",
    "service": "DAZN",
@@ -2812,36 +2846,6 @@
    "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNN1lwN1VMUmlSMDh3Q2xjM2R3WHBCZk9OVGUtVUl4TFhqaXJYaGE2bEN2RnhBcHFCMDBQQ1M3T3JCSWN0MjQ4MXdOTHVhMVdiME1pdG1Wd01mbWROR1Y1eDhFZU5HVS1BdlFwMENnOEo2cVlZTDNMNlp4ZkxpeC1nT2R3YUZycGhSZWhZbTREVm9LMkk3MnJTaVB0X2drNnJpNnpqbDF0Skp2MGoxbnc?oc=5",
    "query": "DAZN prix abonnement",
    "found": "2026-12-18T23:52:15.027621+01:00"
-  },
-  {
-   "date": "2026-12-08T05:00:05+01:00",
-   "type": "novita",
-   "service": "Sky TV",
-   "country": "IT",
-   "text": "NOW Pass Sport a 34,99 euro al mese: cosa cambia dal 9 dicembre - WebMagazine24",
-   "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ2EzNmtpUV9tMHVBNFpGOThCSGJPSi1jRVJmZTU1b1ppa2wwUVQwSFhQUGlRcm9RSm8zY2tXMTN5Q3hsdGhtYlVWSi1ua1hDRUVEWURRRkRGd3VZdnV1OEJJazNyQjZEaE5RaklDVjlkLURwWEJmSEd0WlEwbFZEa0JfZUExWm5KVUE?oc=5",
-   "query": "Sky offerta prezzo",
-   "found": "2026-12-08T17:51:11.066091+01:00"
-  },
-  {
-   "date": "2026-12-07T21:24:00+01:00",
-   "type": "novita",
-   "service": "Sky TV",
-   "country": "IT",
-   "text": "Napoli resta in attesa su André Luís: Corinthians chiede prezzo più alto dopo il rifiuto dell'offerta - Sport Napoli News",
-   "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLTIzZElxanMyMDlzbmp3VVZna1c5R3JIclEyTTZVSktnNVBfX2dIR2hPM01WTzdCakR3WHotel90eGFWd1VXNjZuU0gzdDlLME9fTEdpUTV4TWNEc19maHJfNzJQeFRVNkVmT0hTYmtOVUhFdEk3VVI5dHluUmpRTlk5S2lOcEdxMFpuWVJPSjJDeW54MFhVN2x4Zw?oc=5",
-   "query": "Sky offerta prezzo",
-   "found": "2026-12-10T07:56:03.167068+01:00"
-  },
-  {
-   "date": "2026-12-07T20:03:24+01:00",
-   "type": "novita",
-   "service": "PlayStation Plus",
-   "country": "IT",
-   "text": "PS5 di nuovo disponibile, prezzi e dove comprarla - Meteora Web",
-   "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWUt4SDdXbkcxLTljVm1melpIQ2Ruc1lPUDVYQ3V1LVh6MGFZRmN6NmVueFNYenBaZlg2NGFuWWZDb3RUNXpUU1o4OFVQQW5QUmtjeXlsVVdadmJfcVN1a0U2OWhIZzdZdGdtYkdhNnZjSmhKeVlROTBhNFk1VGM4SVhXWDFjYTlxanN6XzB6cXdnT1VRaThsYVR6TlVZLU1MdV94MzR1NzJjQnM3U3JFRA?oc=5",
-   "query": "PlayStation Plus prezzo",
-   "found": "2026-12-08T06:08:11.363371+01:00"
   }
  ]
 }
