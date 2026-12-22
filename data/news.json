@@ -912,8 +912,10 @@
   "paramountplusangebotfür299dslweb",
   "passaafastwebdatimcomefarecostidiuscitaeofferteselectranet",
   "passaailiadconprezzofissopersempreeccolapromodaattivareanovembrehdblogit",
+  "passaailiaddawindtreofferteportabilitàecostiselectranet",
   "passaakenamobiledawindtreofferteportabilitàecostiselectranet",
   "passaaskymobileofferteecoperturaaconfrontosegugioit",
+  "passaatimdavodafoneportabilitàofferteecostiperlasciarevodafoneselectranet",
   "passaatimdawindtreportabilitàofferteecostiperlasciarewindtreselectranet",
   "passaatimneinegozipromoda499euroalmesenonpiùattivabilidapostemobilemondomobilewebit",
   "passaatimonlinecontropostemobileadessosolotimwondera999euroalmesemondomobilewebit",
@@ -1100,7 +1102,9 @@
   "rimodulazionitelefoniaeccogliaumentidiottobre2026mondomobilewebit",
   "rimodulazionitimgennaioefebbraio2027aumentiecomeevitarlifacileit",
   "rimodulazionitimottobrefisso299eurotimvisionpiùcaratecnoandroid",
+  "rimodulazionitimvisionaumentifinoa3euroalmeseagiàclienticonpianimensilimondomobileweb",
   "rimodulazionitimvisionaumentifinoa3euroalmeseagiàclienticonpianimensilimondomobilewebit",
+  "rimodulazionitimvisionsupacchettiannualiaumentifinoa7euroalmesedamarzo2027mondomobileweb",
   "rimodulazionitimvisionsupacchettiannualiaumentifinoa7euroalmesedamarzo2027mondomobilewebit",
   "rimodulazionitimvodafoneaumentiperilmobiledaaprile2026sostariffe",
   "rimodulazionivodafonefissofinoa399inpiùalmesefacileit",
@@ -1190,6 +1194,7 @@
   "skywifipergiàclientiskytvinomaggiounbuonoregaloamazonda75euromondomobilewebitnewstelefoniaofferte",
   "skywifiregalaunbuonoamazonda100euroaiclientiskytvtecnoandroid",
   "skywifiregalaunbuonoamazonda75euroaiclientiskytvtecnoandroid",
+  "skywifitornainpromoda1690euroalmesepergiàclientiskytvsuftthopenfibermondomobileweb",
   "skywifitornainpromoda1690euroalmesepergiàclientiskytvsuftthopenfibermondomobilewebit",
   "skywifitvecinemaa3590almeseconunannodiprimeinregalotomshardware",
   "skywifitvecinemaa3590almeseconunannodiprimeinregalowwwtomshwit",
@@ -1313,6 +1318,7 @@
   "timvisioncondisneynuovoprezzomensileinpromoperalcunigiàclientitimmondomobilewebit",
   "timvisioncondisneyperigiàclientitimsalea5euroalmesetecnoandroid",
   "timvisionconnetflixehboinoffertaa8euroalmesedisponibilelanuovapromohardwareupgrade",
+  "timvisioncontimwificasadamarzo2027rincarifinoa60euroannuisualcunipianimondomobileweb",
   "timvisioncontimwificasadamarzo2027rincarifinoa60euroannuisualcunipianimondomobilewebit",
   "timvisioncontimwificasarincarodi1euroalmesedal2027tecnoandroid",
   "timvisioninarrivonuoviprezziperleopzionistandardepremiumdihbomaxenetflixmondomobileweb",
@@ -1851,6 +1857,16 @@
    "found": "2026-12-17T21:37:52.771051+01:00"
   },
   {
+   "date": "2026-12-17T19:00:00+01:00",
+   "type": "novita",
+   "service": "Sky TV",
+   "country": "IT",
+   "text": "Sky Wifi torna in promo da 16,90 euro al mese per già clienti Sky TV su FTTH Open Fiber - MondoMobileWeb",
+   "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSE9lS2ktUmlnWC00Z28wQkdDUmtHa1g4NGd5VnhOci1nWXJrcEw4TjZvYS1fajh4cEFLekI0a29MUFFjY3VYSzY4ZEFQdnpXR0NjMURfUFE1X1dkV3JKY2IwcmRZN3puWDR4M0E3V01nWS1NbG1MNks4VHkxY0pqdnNDOHBHbFhOaVVRLTMyQkZjNS1SODdCTFhHN3RvX2x4T3VfMHhlRUYtdnpNSjNyNWhiYw?oc=5",
+   "query": "Sky offerta prezzo",
+   "found": "2026-12-22T04:58:02.023698+01:00"
+  },
+  {
    "date": "2026-12-17T18:24:00+01:00",
    "type": "novita",
    "service": "Sky TV",
@@ -2111,6 +2127,16 @@
    "found": "2026-12-17T16:52:35.254366+01:00"
   },
   {
+   "date": "2026-12-16T09:00:00+01:00",
+   "type": "novita",
+   "service": "TIM",
+   "country": "IT",
+   "text": "Passa a TIM da Vodafone: portabilità, offerte e costi per lasciare Vodafone - selectra.net",
+   "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiblpZQm84Wl9CT2huM3dfMXpycFVHb1FUZUdkNDdVRkpqMHBxQnl4UEhvVmVoRVVxOGdNcmtnZGVjb1dsSDNlWkx3Rk9iYmlKMDBoSC1nREkzd0dXZzlWeVRfN19TdFdGS2FXcXdXcDBUVXMyVGc?oc=5",
+   "query": "TIMVISION offerta",
+   "found": "2026-12-22T04:58:02.023698+01:00"
+  },
+  {
    "date": "2026-12-15T20:11:00+01:00",
    "type": "novita",
    "service": "TIM",
@@ -2271,6 +2297,16 @@
    "found": "2026-12-15T22:49:19.174942+01:00"
   },
   {
+   "date": "2026-12-15T10:30:00+01:00",
+   "type": "novita",
+   "service": "TIM",
+   "country": "IT",
+   "text": "Rimodulazioni TIMVISION: aumenti fino a 3 euro al mese a già clienti con piani mensili - MondoMobileWeb",
+   "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOajM2c0E2aG5SeU10Q1pIREZIdkxKNUFFNHB6UUxYLTZ3UWRYOEFaWXQtREZLSW95YzZYRnFKQmFkR1N2MUFtNm4zOEFsZGNpbmFGQlkxN09ac0w0ZEdPVENPUjB4RWp4aXRzOTVsRmNrRmZsa2VpOC1CVjdFQ2FzZlFMSGVKQXBuQzlaSGxfdkpCdWNBd21GN0tQajE5UnJpQncteHN6VVhpRWVZMmlXbEc0bXpLY1J3dXEyY1QzYWQ?oc=5",
+   "query": "TIMVISION offerta",
+   "found": "2026-12-22T04:58:02.023698+01:00"
+  },
+  {
    "date": "2026-12-15T09:00:00+01:00",
    "type": "novita",
    "service": "TIM",
@@ -2311,6 +2347,16 @@
    "found": "2026-12-15T03:06:13.341715+01:00"
   },
   {
+   "date": "2026-12-14T19:56:00+01:00",
+   "type": "novita",
+   "service": "TIM",
+   "country": "IT",
+   "text": "TIMVISION con TIM WiFi Casa: da Marzo 2027 rincari fino a 60 euro annui su alcuni piani - MondoMobileWeb",
+   "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeHktZDYzM1RMTkFtallmWnZTNVg2S05ZN3l1NmpFMFZTU05Nbk5XUlByaDJMYTg5N05GQkVqeXY1Vk1WMEtEMWJ0SWk0d1dxYXoxT3plSGRRYXh5a2IzSmdpZDZMZUhkVEp1bFRIbTBTRm45TmM3cDlTbDhLbXRUc01sVklqc2Q2TklubnUtVE9uTllrV3VQZHl2SEtueG1qSmxYNmh5eFl4SklYMXBpSFpZYWtQUnFJbjNqVXpWbHRjdw?oc=5",
+   "query": "TIMVISION offerta",
+   "found": "2026-12-22T04:58:02.023698+01:00"
+  },
+  {
    "date": "2026-12-14T17:51:01+01:00",
    "type": "novita",
    "service": "DAZN",
@@ -2349,6 +2395,16 @@
    "source": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT1NuV0MxOWN0aktacDdpaEVmTUotVEFCd1dEdm5zUTlxNnZPTE00SFZtenlhZWFoUFVrUmlHVzd3a1R1bkR2LXVqNGZOTk5oTXlld0xTcFd6NU4xb0czakx1RVVGSmFFdjUwaWhBZlJqbUlIYURCSmZVYzZRYWFpeEdsdl96OC1GbUxTR1lXYUVZOGNKeUxNWnRGdlZQVUNQSGFjam9CTkZRNGN5aUVkamRMZzgyVFdoWWk2SFNTSDBQSy1l?oc=5",
    "query": "TIMVISION offerta",
    "found": "2026-12-15T03:06:13.341715+01:00"
+  },
+  {
+   "date": "2026-12-14T17:43:00+01:00",
+   "type": "novita",
+   "service": "TIM",
+   "country": "IT",
+   "text": "Rimodulazioni TIMVISION su pacchetti annuali: aumenti fino a 7 euro al mese da Marzo 2027 - MondoMobileWeb",
+   "source": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT1NuV0MxOWN0aktacDdpaEVmTUotVEFCd1dEdm5zUTlxNnZPTE00SFZtenlhZWFoUFVrUmlHVzd3a1R1bkR2LXVqNGZOTk5oTXlld0xTcFd6NU4xb0czakx1RVVGSmFFdjUwaWhBZlJqbUlIYURCSmZVYzZRYWFpeEdsdl96OC1GbUxTR1lXYUVZOGNKeUxNWnRGdlZQVUNQSGFjam9CTkZRNGN5aUVkamRMZzgyVFdoWWk2SFNTSDBQSy1l?oc=5",
+   "query": "TIMVISION offerta",
+   "found": "2026-12-22T04:58:02.023698+01:00"
   },
   {
    "date": "2026-12-14T17:42:27+01:00",
@@ -2439,6 +2495,16 @@
    "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15NW5UTEZzSGhvd19HYThzTzZDaHBvZEszTUJVTGM1NUJ6bXhuTFlWVzJnTG1INUFMQ1BMYVpSNHdLS19haTVqbzJBMXhkU3NrMnJRVjdYWUZISjM1NlcyY05ieUp0UWhCcmZSMlhB?oc=5",
    "query": "TIMVISION offerta",
    "found": "2026-12-22T00:05:36.034626+01:00"
+  },
+  {
+   "date": "2026-12-14T09:00:00+01:00",
+   "type": "novita",
+   "service": "Fibra",
+   "country": "IT",
+   "text": "Passa a Iliad da WindTre: offerte, portabilità e costi - selectra.net",
+   "source": "https://news.google.com/rss/articles/CBMic0FVX3lxTE04eVZJbXp0NkZZWmZNazltZFRSY1Z1NGk3THYzWjhNSXRsY0J5RGlUejM1a1hia0RvUkthZVlFV2hpQW9SNXVnVXRFNGMxQlNNc2M1SlFVb0t4VFVaVGdHQ0VXMXpCQTRWSEJDbk14SWgyQ3M?oc=5",
+   "query": "offerte fibra WindTre Vodafone Fastweb Iliad",
+   "found": "2026-12-22T04:58:02.023698+01:00"
   },
   {
    "date": "2026-12-14T07:24:28+01:00",
@@ -2829,66 +2895,6 @@
    "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN3Nad2FrcXRvY2l4eTRDWE4wZHZLc2ZxUU5lRTRNeUtfcEY4dzBNcUNYc2FuYUdHMldOYW9XeEYzT2lBdW11QmpydjZhUTF6a2oxOF94aV9sZjhUN2NjOWRHalRvQUJpVzZ5aUNmMkliR21aYmJNejdTN19yd1EwUjZYd2RHVEdoSEJENnFoYmM?oc=5",
    "query": "DAZN precio",
    "found": "2026-12-19T10:23:48.208731+01:00"
-  },
-  {
-   "date": "2026-12-10T20:39:15+01:00",
-   "type": "novita",
-   "service": "DAZN",
-   "country": "ES",
-   "text": "DAZN lanza una promoción especial: consigue dos meses de su plan Premium prácticamente gratis - SPORT",
-   "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMVZMZ0JYazUyc0VPUTVXdVZEMDkxdlV2SUloVWdMNHgtdFdGVE9yeWZlQXBIRUJGUzNFYUFXMmFmN3o4SWpmdHBtTkNJUzhWWGVCaU9CYjFncjJmVUhpVVl5SFVnMHJoLTMzLXFoYkh2VEZkTE1ORUQtZThYMzZWdERXZFNSdDI4WW1OMUJ2STV3QUp2Qmc0aXN3SDFLV2hiSk9IbmJIeURXZ2ZmcGQ0VGVQekdaM0ta0gG4AUFVX3lxTE1YaDdMeG1jQnZpM0hfVXRkeko4OTdpQmUxcWFSWDAyZ3ViWHVFUVRaLUJZNFYxTzVuQXNtMDl4N1FEUFROS2VnU0huaXl6WkxQT3V4VHBnZk9SNkIwclp6UDVjX1pTNDZkV2ItbTJiZ1hLRFFDOXBwQk13dmZzby1qUXg2NjNXS3pQWXlEMXJUejNQODF0Z2Vfd3lmZVRHeGtjdldHTFVVRFFIYzhrSEFiZUdWeWl2VEU?oc=5",
-   "query": "DAZN oferta plan",
-   "found": "2026-12-11T17:30:53.561288+01:00"
-  },
-  {
-   "date": "2026-12-10T20:38:13+01:00",
-   "type": "novita",
-   "service": "TIM",
-   "country": "IT",
-   "text": "Tariffe cellulari per anziani del 2020: 7 soluzioni |... - ComparaSemplice",
-   "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMDJOR0hjZHhPOTRaU0ZXQ1c5SlFyQUVVbXZRdU9RRWxMVUk4amQ0Wm91UHBvSlNENEFuTVE4TGE3U0RRMjh1WUVDaUNibkRtRHdiSDlIRGQ1WlVUdGd3ZE4tVXUyUG55cHY1c3NrQXM4RWlIRmNIWnQ4M21MMEN6NWNNV3VKQQ?oc=5",
-   "query": "offerte TIM fibra",
-   "found": "2026-12-11T01:19:42.033521+01:00"
-  },
-  {
-   "date": "2026-12-10T19:39:00+01:00",
-   "type": "novita",
-   "service": "PlayStation Plus",
-   "country": "IT",
-   "text": "PlayStation Store scatenato per i The Game Awards: sconti fino al 90% su PS4 e PS5 - Everyeye.it",
-   "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTllxV0pUYThMTTV1SnM2ajRRbWYtS0s2V3dVdXFObkg3MEI0T0NGTGYzR2s5bFpyQUhPbTVwVExzN0dSZEt1OGcxWEpsRzBHb0tLME9HZlljUlRJaGVHTHJxWHM3OFZnaG5XOEFwMXk0dFo4c0w5cm01MXI3VnZDV19MQTgzak5JWW9mVWRLTHZPRVFiM3Y1eVlnYUJUOWV4ZmVCdDdidk4?oc=5",
-   "query": "PlayStation Plus prezzo",
-   "found": "2026-12-15T22:49:19.174942+01:00"
-  },
-  {
-   "date": "2026-12-10T18:38:38+01:00",
-   "type": "novita",
-   "service": "PlayStation Plus",
-   "country": "IT",
-   "text": "Il PlayStation Store dà il via agli sconti dei The Game Awards: Death Stranding 2, 007 First Light e non solo - Multiplayer",
-   "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTmtZckVxdXE2ZzBCRnZST1ZYLXBxV2k5MGNIdDdrVGZYbHRhbURzLXlBOEhWYWFDRENrNUhQYmRzdWpTSHNRQmdVTEF2eVZPT0RucjFOVDk5MnowMFJaMF9mN2c0WllBYS15bF9mYmU0Mlg3RkdpWlBPTnRuajZBai0ySXllQ0JydzFXdkJlanQ1N2lvRkwxQURZOUgzaUprOFdGUFVZWWF1UndtNnR0T3RXQjhYNUZDM2Fv?oc=5",
-   "query": "PlayStation Plus prezzo",
-   "found": "2026-12-11T01:19:42.033521+01:00"
-  },
-  {
-   "date": "2026-12-10T18:38:38+01:00",
-   "type": "novita",
-   "service": "PlayStation Plus",
-   "country": "IT",
-   "text": "Il PlayStation Store dà il via agli sconti dei The Game Awards: Death Stranding 2, 007 First Light e non solo - Multiplayer.it",
-   "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTmtZckVxdXE2ZzBCRnZST1ZYLXBxV2k5MGNIdDdrVGZYbHRhbURzLXlBOEhWYWFDRENrNUhQYmRzdWpTSHNRQmdVTEF2eVZPT0RucjFOVDk5MnowMFJaMF9mN2c0WllBYS15bF9mYmU0Mlg3RkdpWlBPTnRuajZBai0ySXllQ0JydzFXdkJlanQ1N2lvRkwxQURZOUgzaUprOFdGUFVZWWF1UndtNnR0T3RXQjhYNUZDM2Fv?oc=5",
-   "query": "PlayStation Plus prezzo",
-   "found": "2026-12-17T21:37:52.771051+01:00"
-  },
-  {
-   "date": "2026-12-10T17:24:26+01:00",
-   "type": "novita",
-   "service": "DAZN",
-   "country": "ES",
-   "text": "¡Una gran noticia para los fans del deporte! DAZN estrena la Navidad con hasta un 25% de descuento - DAZN",
-   "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaU5YVl9RS2NDSDNNQ29MTVBrWE1JUFI5VkdpNEp0cThFdHhhQlRFUXpwbnNicmZpS0Y2NHZ1ZkRvQ3I2NnZhTGYwN01JS05ib2Uxci1LYlVyUjBUVFNvbEFDd1hfS1lYUlNJazlFQ2VvSXk3NzZrNWhtUUEwSlBSdDFVUDhBSFZtaTNDSkpQYnhtWmxvaHQyb0dGWFhYZUNLMElGVlNiajNiVnpNRXVTWm8wR2cwWGVfRTB3WFVrX3VLQUU?oc=5",
-   "query": "DAZN oferta plan",
-   "found": "2026-12-11T01:19:42.033521+01:00"
   }
  ]
 }
