@@ -1,12 +1,12 @@
 {
- "run": "2026-12-27T21:44:41.920772+01:00",
+ "run": "2026-12-28T02:19:03.910302+01:00",
  "sources": [
   {
    "service": "Sky TV",
    "url": "https://www.sky.it/offerte/sky-sport-sky-calcio-insieme",
    "ok": true,
    "prices_found": 2,
-   "promo_words": 13
+   "promo_words": 12
   },
   {
    "service": "Sky TV",
@@ -170,5 +170,5 @@
    "promo_words": 11
   }
  ],
- "events": 3
+ "events": 2
 }
