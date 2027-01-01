@@ -200,6 +200,7 @@
   "comeavereplaystationplusgratisnovembre2026tuttotekit",
   "comeavereplaystationplusgratisottobre2026tuttotekit",
   "comeaveretimvisiongratisdicembre2026tuttotekit",
+  "comeaveretimvisiongratisgennaio2027tuttotekit",
   "comeaveretimvisiongratisnovembre2026tuttotekit",
   "comeottenere3mesidigiochiplaystationplusessentialalprezzodiunosoloconquestotruccoeveryeyeit",
   "comesceglierelamiglioreoffertafibraperlacasavelocitàcoperturaecostinascosticorrieredellasera",
@@ -666,6 +667,7 @@
   "internetconchiamateillimitateanovembre2026offerteda2299mesefacileit",
   "internetconchiamateillimitateoffertedinovembre2026facileit",
   "internetconchiamateillimitatepianida2699mesefacileit",
+  "internetricaricabilepercasaleoffertesenzaabbonamentodidicembre2026selectranet",
   "internetsatellitareofferteprezziecomefunzionainitaliaselectra",
   "internetsecondacasasenzatelefonoleoffertedidicembre2026selectra",
   "internetsecondacasasenzatelefonoleoffertedinovembre2026selectra",
@@ -1149,6 +1151,7 @@
   "prezzodieselebenzinaitaliatraipaesieuropeipiùcolpitidalcarocarburanteskytg24",
   "prezzodieselnuovotaglioacciseescontosulgasoliodaoggial7novembreskytg24",
   "prezzodieselnuovotaglioaccisescontosulgasoliodaoggial23novembreskytg24",
+  "prezzodips6sonypotrebbevenderlainperditaallancioabsolutegamer",
   "prezzofissoper2anniconplenitudeeccoloffertasostariffe",
   "prezzogplemetanoinaumentonuovirincarilegatialcarocarburantisky",
   "prezzogplemetanoinaumentonuovirincarilegatialcarocarburantiskytg24",
@@ -1198,6 +1201,7 @@
   "quandoescegta6il19novembreorarioprezzoepreloadfantagiochi",
   "quandoiniziailblackfridayplaystation2026initaliaechescontipossiamoaspettarcieveryeyeit",
   "quantoconsumalaps5laswitch2unpceilquest3euroallorafantagiochi",
+  "quantocostaprimevideoprezzomensileeannualeprovagratuitaselectra",
   "quantocostaps5slimaottobre2026eccolemiglioriofferteperrisparmiareeveryeyeit",
   "quantocostaunoradigiocoi6candidatialgoty2026ineurofantagiochi",
   "quantocosteràlaps5perilblackfridaycisarannoscontieofferteperrisparmiareeveryeyeit",
@@ -1296,7 +1300,9 @@
   "shadowofthecolossusremakeamenodi5eurospaziogames",
   "sigaretteetabacconuoviaumentiprezzilemarcheeipacchettiinteressatiskytg24",
   "silenthilltownfallperpcèpreordinabilealprezzopiùbassosuinstantgamingignitalia",
+  "simaconsumolemiglioritariffemobilesenzacanoneselectra",
   "simdaticon200gigale5miglioriofferteamenodi10almesecomparasemplice",
+  "simgigaillimitatileofferteaconfrontodidicembre2026selectra",
   "simiotlemiglioriofferteconsumerdel2027perantifurtitrackeredomoticacomparasemplice",
   "simperapplewatchleoffertedisponibiliecomeattivarlecomparasemplice",
   "simperminorenni2026lemiglioriofferteperbambinieragazzicomparasemplice",
@@ -1590,6 +1596,16 @@
   "übertragungvonbundesligachampionsleagueundeuropaleagueindersaison202728fußballlivebeidaznsehenalleinformationenzudentvre"
  ],
  "items": [
+  {
+   "date": "2027-01-01T01:25:18+01:00",
+   "type": "novita",
+   "service": "TIM",
+   "country": "IT",
+   "text": "Come avere TIMvision gratis | Gennaio 2027 - tuttotek.it",
+   "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWXBxNVJuT3BxLTQxb2x3c0c2Z09FYWZBc0hMYV9HOExUdDZLUTdibDhVV0ZfYzhJdlJwZlU5alFhVWcyVDhtX3VVam5BUFYtYXI0TC1kaTZULWNJcERQZUxYOTV5Q1MxY2RxVFBUcm4xTEdLUTlzbGt0QWtSbHNfN1cwcElfUQ?oc=5",
+   "query": "TIMVISION offerta",
+   "found": "2027-01-01T03:50:22.417896+01:00"
+  },
   {
    "date": "2026-12-31T21:13:35+01:00",
    "type": "novita",
@@ -2079,6 +2095,16 @@
    "source": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUUd5dG15RldrcE4zZm1FdjJBNl9YTk5hUFVvRmQ5dV9pSzV4R3dkRDJlMUFGcmoxX19CYTF5NC1Ddy1ZcTRxRC15MVZJNFdLc3BZN18xeDd3dU1rZTJCYzBGYU9wbEJmNnRvUG91cXFVdG9pMk1OZHZyOG5fV0xIaHVXNnl1MEZxbHRCV2hDVl9DUENjVGR3a09yek1UWjZOTzFNbGdGOVdVbXM5YU9ZOHVKSWx3TUJadDJ1VjVJUGRySEZ2?oc=5",
    "query": "Sky offerta prezzo",
    "found": "2026-12-27T16:26:03.200926+01:00"
+  },
+  {
+   "date": "2026-12-27T10:21:00+01:00",
+   "type": "novita",
+   "service": "PlayStation Plus",
+   "country": "IT",
+   "text": "Prezzo di PS6: Sony potrebbe venderla in perdita al lancio - absolutegamer",
+   "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BNzVFQ0hiU3RzbUJVeEU4RDJtOGZsSVJWcVJuOXY1Q2Z6OE9rZC1EMWRqUGlPWWVmOXpJRjBmaThYcVc0Q3o1QmtnNzdoTVFHNndNQ3hqamRLMkNwVWE5UW9YSGRuVGkwQlF5VlZqSWJ3VGR3aTlRcWdGY2c1QQ?oc=5",
+   "query": "PlayStation Plus prezzo",
+   "found": "2027-01-01T03:50:22.417896+01:00"
   },
   {
    "date": "2026-12-26T19:22:02+01:00",
@@ -2631,6 +2657,16 @@
    "found": "2026-12-31T16:25:22.394938+01:00"
   },
   {
+   "date": "2026-12-22T09:00:00+01:00",
+   "type": "novita",
+   "service": "Sky TV",
+   "country": "IT",
+   "text": "Quanto costa Prime Video? Prezzo mensile e annuale, prova gratuita - Selectra",
+   "source": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaNU9iWThaZTFjcFpwTm1vOFVBbXlpN2lubWFJcENOVnl0QWdyTHNQLUs5TUNhc1hyNXpYNTQ5amUwa0J4eUJrRmZYUVE2LWRRWnpQQ2pWa2VNbm1TSFZEOTVCVWtESzJYY3FUTw?oc=5",
+   "query": "Sky offerta prezzo",
+   "found": "2027-01-01T03:50:22.417896+01:00"
+  },
+  {
    "date": "2026-12-22T08:44:53+01:00",
    "type": "novita",
    "service": "DAZN",
@@ -2891,6 +2927,26 @@
    "found": "2026-12-31T22:55:46.181832+01:00"
   },
   {
+   "date": "2026-12-21T09:00:00+01:00",
+   "type": "novita",
+   "service": "TIM",
+   "country": "IT",
+   "text": "Internet ricaricabile per casa: le offerte senza abbonamento di dicembre 2026 - selectra.net",
+   "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0yWkYtWkZVa2xHaHcyM3VNZWJtUGpmbV9NLU9XZzNDUVU5X0VpeTlxMmIwLXIxQU1iaG9KNVBOajNNUHNVZXE2M05EVGhaX0RfNEdkbW1yLTdOWXBuNTVibm00VzJnM3kzdEFlZGU2X3VzWUN2YUVtS3pJTQ?oc=5",
+   "query": "offerte TIM fibra",
+   "found": "2027-01-01T03:50:22.417896+01:00"
+  },
+  {
+   "date": "2026-12-21T09:00:00+01:00",
+   "type": "novita",
+   "service": "TIM",
+   "country": "IT",
+   "text": "SIM a consumo: le migliori tariffe mobile senza canone - Selectra",
+   "source": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kbXRkTjI4QTdldUpmc3pIaXNYVWszNm1yVVlBTXVSVGU5WUdqaUNtRlZMeFJKbFBZQnVzcTdIcklGcmV5WXZjbGt2bzV2TVMxOW42THpxb2IxTVZYMWhGbzVhbjltWnhR?oc=5",
+   "query": "offerte TIM fibra",
+   "found": "2027-01-01T03:50:22.417896+01:00"
+  },
+  {
    "date": "2026-12-21T08:13:39+01:00",
    "type": "novita",
    "service": "TIM",
@@ -3039,56 +3095,6 @@
    "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTHJTYzRTNnBYMEJzaE1YOTRPSl9WeXk4QWFkVmotOENyMDRSaHpDZ3g5bXl2WXJjQXp5UlBxX082NWZIb2ktYjhjMHZySTlsazJzMTB2UEtZWnRIVFNCbERWd3FvWFdMTkJtVDNiZ2xLZzIydEYzOFUxWUJ5d3RKTmQzVEpmcVh4NUhyUXZ3?oc=5",
    "query": "TIMVISION offerta",
    "found": "2026-12-20T09:20:44.143586+01:00"
-  },
-  {
-   "date": "2026-12-20T07:49:00+01:00",
-   "type": "novita",
-   "service": "TIM",
-   "country": "IT",
-   "text": "TIMVISION aumenta i prezzi fino a 60 euro, ecco quando scattano i rincari - Techpost",
-   "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWVg3X0lmN0lld0I0WkNWOFZlbGlxWWhZWHNZcmhTaERJU01ndS1qRzJmM2xneHNDQWszUEt4M3JscmdWeUFYYVlJZWMtNmtIb2RJYjBRbml5TTI0Q3F2NllhblNtNnBXNDlydFZMcXZTVi1ZTXRRUUJxTU45QUJYSFJFNDRHc2pPdVhVYmg4YkZScDNOODNOWXpuamZFZldTRHZCMmpRNWV3SHpOdXE5RlZB?oc=5",
-   "query": "TIMVISION offerta",
-   "found": "2026-12-20T09:20:44.143586+01:00"
-  },
-  {
-   "date": "2026-12-20T06:50:00+01:00",
-   "type": "novita",
-   "service": "TIM",
-   "country": "IT",
-   "text": "TIMVISION, rincari fino a 60 euro su TIM WiFi Casa da marzo 2027 - TecnoAndroid",
-   "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUGRkaFVXUkFZRDdKT0h6VVlLUVhnRkVSbWVNMlM4dFJ2WEZuNHdYQXpKeDA1Um0yMHlEV0w0NGtaQzZTclBhSk1KVHJWQUUwQm5BendjYjlQVkhaY05NTUdaU3VrU2lXaGRWekpaaFZpZG5ZMkhrdEdnNjRWanptS19TT1RhY1FMZHRjTXRZazdfMDNvU3NvX0E3OTlaVkFRSUkyd245WlE?oc=5",
-   "query": "TIMVISION offerta",
-   "found": "2026-12-20T09:20:44.143586+01:00"
-  },
-  {
-   "date": "2026-12-20T06:49:26+01:00",
-   "type": "novita",
-   "service": "Sky TV",
-   "country": "IT",
-   "text": "Venezia, il ticket d'ingresso potrà salire fino a 20 euro: cosa cambia e come funziona - Sky TG24",
-   "source": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fQjZPalJGODFWSzBJLTM1X1locWVLRUpyV2dwUlpwUFB6R3dJekljZE0tU01wYWU3RllDUmNfUzU0QzFBcVBsZ242WjRsQ2dJRTV3NUJuMFBtUGV3Rl82NWRPRzBzdjE5V3JoWWNiMnM?oc=5",
-   "query": "Sky offerta prezzo",
-   "found": "2026-12-25T18:50:01.091086+01:00"
-  },
-  {
-   "date": "2026-12-19T20:30:52+01:00",
-   "type": "novita",
-   "service": "PlayStation Plus",
-   "country": "IT",
-   "text": "PlayStation Portal torna disponibile su Amazon al prezzo di 219€ - TuttoTech.net",
-   "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYVBRZy1KWE84cTRIa2hDbDdEZ2I5bXg5M05tUHQ5d1ZEMGFKYmxYUDg4bXFhZnBGVnFWeVhNaV9nUU5Tdjdnd05xUUszajRSeUl5RlFZbjJrTEpwa2tkRmpkWEtLX0NiSGFWM2E5ZDJ5SzRFdzcyS2gtelNaRmJNMllUOWcxWVc0YTFseE1uUmF3cjFwNzgyOEJNbGgzb0dkc0xLRUxHMVY4MzNranIyXw?oc=5",
-   "query": "PlayStation Plus prezzo",
-   "found": "2026-12-19T20:52:31.115735+01:00"
-  },
-  {
-   "date": "2026-12-19T20:19:51+01:00",
-   "type": "novita",
-   "service": "PlayStation Plus",
-   "country": "IT",
-   "text": "Sul PlayStation Store sono iniziati gli Sconti di gennaio con una selezione in accesso anticipato per gli abbonati a PS Plus - Multiplayer.it",
-   "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMkhzSVBNQkxoZl9ORWVWYVIxU2R0VmZBUjhJVU5JaVlwa1F4b1JUVTBQVnlKZzJvWGJIQ2JMRFdpVS1TUGsycE1WWE1ULWR6b2l1aTJmLWFvV0IxSjJ2MmxMZnJOaWZabnBpS0hSTEpiXzU3dnRYUW1HZ25qR0dxNGk3MlFlLXlPMDhoME5SSERtRTVtdXNOOUY0akN5MVNlSmI5YmVJb3VicE1ORzRUT0c3TGRjZw?oc=5",
-   "query": "PlayStation Plus prezzo",
-   "found": "2026-12-19T20:52:31.115735+01:00"
   }
  ]
 }
