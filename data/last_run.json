@@ -1,5 +1,5 @@
 {
- "run": "2027-01-02T02:16:24.157704+01:00",
+ "run": "2027-01-02T08:54:06.008729+01:00",
  "sources": [
   {
    "service": "Sky TV",
@@ -113,10 +113,8 @@
   {
    "service": "TIM",
    "url": "https://www.tim.it/offerte-tv/timvision-dazn",
-   "ok": true,
-   "prices_found": 0,
-   "promo_words": 106,
-   "note": "nessun prezzo nel testo (pagina dinamica?) - mantenuti ultimi valori noti"
+   "ok": false,
+   "error": "503 Server Error: Service Unavailable for url: https://www.tim.it/offerte-tv/timvision-dazn"
   },
   {
    "service": "WindTre",
@@ -170,5 +168,5 @@
    "promo_words": 11
   }
  ],
- "events": 7
+ "events": 4
 }
